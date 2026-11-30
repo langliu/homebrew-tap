@@ -1,6 +1,6 @@
 cask "llmeter" do
-  version "0.1.14"
-  sha256 "e968f5d55812a75858616f120a3a75f8801b70ba906168183592b08a3bd2c930"
+  version "0.1.15"
+  sha256 "f3425e778cf324b03477f6c67f1d76a9a0f5bed0496b280fafa12f50a1c4c064"
 
   url "https://github.com/langliu/llmeter/releases/download/v#{version}/LLMeter-macos-arm64.zip"
   name "LLMeter"
